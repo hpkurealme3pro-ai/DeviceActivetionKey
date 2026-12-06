@@ -12,5 +12,12 @@
         "expirydate": "10-08-2045",
         "Allowoffline": true,
         "is_paid": null
+    },
+        {
+        "device_id": "a99e50a2470c03ba",
+        "key": "halahkenakau",
+        "expirydate": "18-11-2050",
+        "Allowoffline": true,
+        "is_paid": 1
     }
 ]
