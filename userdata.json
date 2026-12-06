@@ -1,0 +1,16 @@
+[
+{
+        "device_id": "51e3123f4afc81cb",
+        "key": "51e3123f4afc81cb",
+        "expirydate": "18-11-2050",
+        "Allowoffline": true,
+        "is_paid": 1
+    },
+    {
+        "device_id": "4170a3f130a2ed8a",
+        "key": "4170a3f130a2ed8a",
+        "expirydate": "10-08-2045",
+        "Allowoffline": true,
+        "is_paid": null
+    }
+]
